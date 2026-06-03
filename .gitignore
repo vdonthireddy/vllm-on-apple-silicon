@@ -1,0 +1,61 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.Python
+pyvenv.cfg
+
+# Pytest cache
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+tmp/
+temp/
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# Data
+data/
+*.jsonl
+*.sqlite
+
+# Models directory
+./models/*
+
+# Shell history
+*.swp
+*~
+
+# Other
+.env
+.env.*
