@@ -50,7 +50,7 @@ data/
 *.sqlite
 
 # Models directory
-./models/*
+models/
 
 # Shell history
 *.swp
