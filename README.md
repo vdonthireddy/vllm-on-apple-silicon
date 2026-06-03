@@ -3,8 +3,8 @@
 This guide provides step-by-step instructions for downloading and setting up the **google/gemma-4-e2b-it** model and the **vllm-metal** inference engine to serve OpenAI-compatible endpoints on Apple Silicon (M-series) Macs.
 
 We provide automation scripts in the server and client directories to simplify the process:
-*   [start_server.sh](file:///Users/donthireddy/code/vllm/server/start_server.sh): Script to configure memory environment variables and launch the vLLM server.
-*   [test_client.py](file:///Users/donthireddy/code/vllm/client/test_client.py): Python script using the OpenAI SDK to run a test completion with streaming.
+*   [start_server.sh](./server/start_server.sh): Script to configure memory environment variables and launch the vLLM server.
+*   [test_client.py](./client/test_client.py): Python script using the OpenAI SDK to run a test completion with streaming.
 
 ---
 
@@ -85,7 +85,7 @@ pip install vllm-metal
 
 ## Step 3: One-Time Model Download (Minimizing Runtime HF Dependency)
 
-To run vLLM completely offline and avoid checking or connecting to Hugging Face during server execution, perform a one-time download of the model weights to a local directory. Run these commands from the project root (`/Users/donthireddy/code/vllm`):
+To run vLLM completely offline and avoid checking or connecting to Hugging Face during server execution, perform a one-time download of the model weights to a local directory. Run these commands from the project root directory:
 
 1. Visit [Hugging Face](https://huggingface.co/google/gemma-4-e2b-it) and accept the Gemma 4 license terms.
 2. Generate a **User Access Token** (Read permission) under **Settings -> Access Tokens** on Hugging Face.
